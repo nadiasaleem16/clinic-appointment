@@ -25,7 +25,7 @@ app = FastAPI()
 @app.get("/")
 def home():
     logger.info("Home page opened")
-    return {"message": "Clinic Appointment API is running"}
+    return {"message": "Welcome to the Clinic Appointment API"}
 
 patients = []
 doctors = []
