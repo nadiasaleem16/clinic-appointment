@@ -155,3 +155,8 @@ def summarize_appointments():
     except Exception as error:
         logger.error(f"Groq error: {error}")
         raise HTTPException(status_code=500, detail="Could not create summary")
+
+@app.get("/about")
+def about():
+    logger.info("About page opened")
+    return {"message": "Clinic project by Nadia"}        
